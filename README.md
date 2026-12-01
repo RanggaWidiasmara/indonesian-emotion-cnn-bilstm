@@ -32,10 +32,10 @@ All four models were implemented with the **Keras Functional API** using frozen 
 ### Best Model Visualizations (Model 4 — Parallel Dual-Input)
 
 **Training & Validation Accuracy / Loss**
-![Model 4 Accuracy and Loss](04_results/Akurasi_Loss_Model_4.png)
+![Model 4 Accuracy and Loss](04_result/Akurasi_Loss_Model_4.png)
 
 **Confusion Matrix**
-![Model 4 Confusion Matrix](04_results/Confussion_Matrix_Model_4.png)
+![Model 4 Confusion Matrix](04_result/Confussion_Matrix_Model_4.png)
 
 ## Qualitative Stress Test (30 Controlled Cases)
 Evaluated across three 10-sentence scenarios (`Normal`, `Conflicting Emojis`, and `Sarcasm`):
